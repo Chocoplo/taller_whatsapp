@@ -6,3 +6,4 @@
  */
 
 rootProject.name = 'taller_guiado'
+include('server', 'client')
